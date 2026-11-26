@@ -1,0 +1,11 @@
+# dados reais do condomínio (nunca versionar)
+data/
+# Node.js portátil
+runtime/
+# cópias de segurança manuais
+_backup-*/
+node_modules/
+*.log
+*.tmp
+# banco gerado pela demonstração
+demo/dados/

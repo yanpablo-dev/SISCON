@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07152E">
+  <title>SISCON — Gestão de Condomínios</title>
+  <script>/* aplica o tema antes de desenhar a página, evitando “piscar” */
+    try { var t = localStorage.getItem('siscon-tema'); if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'escuro' : 'claro'; document.documentElement.setAttribute('data-tema', t); document.documentElement.setAttribute('data-cidade', localStorage.getItem('siscon-cidade') || 'noturno'); if (localStorage.getItem('siscon-movimento') === 'reduzido') document.documentElement.setAttribute('data-movimento', 'reduzido'); } catch (e) { }</script>
+  <link rel="icon" type="image/svg+xml" href="/img/siscon-icone.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/premium.css">
+  <link rel="stylesheet" href="/ultra.css">
+</head>
+<body>
+  <div id="raiz"><div class="carregando"><div class="marca-c"><img src="/img/siscon-icone.svg" alt=""></div><div class="barra-c"></div>Carregando SISCON…</div></div>
+  <div class="toasts" id="toasts"></div>
+  <script src="/shared/calc.js"></script>
+  <script src="/js/core.js"></script>
+  <script src="/js/derivados.js"></script>
+  <script src="/js/p-dashboard.js"></script>
+  <script src="/js/p-cadastros.js"></script>
+  <script src="/js/p-financeiro.js"></script>
+  <script src="/js/p-cobrancas.js"></script>
+  <script src="/js/p-operacional.js"></script>
+  <script src="/js/p-relatorios.js"></script>
+  <script src="/js/importacao.js"></script>
+  <script src="/js/p-orcamento.js"></script>
+  <script src="/js/p-planocontas.js"></script>
+  <script src="/js/p-gestao.js"></script>
+  <script src="/js/p-manutencao.js"></script>
+  <script src="/js/p-inteligencia.js"></script>
+  <script src="/js/ui-premium.js"></script>
+  <script src="/js/p-analitica.js"></script>
+  <script src="/js/p-config.js"></script>
+  <script>iniciar();</script>
+</body>
+</html>

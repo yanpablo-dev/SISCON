@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SISCON · Logo</title>
+<link rel="icon" type="image/svg+xml" href="siscon-icone.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;800&display=swap">
+<style>
+  body { margin: 0; font-family: Inter, 'Segoe UI', sans-serif; background: #F3F6FC; color: #142541; padding: 32px 16px; }
+  h1 { font-size: 22px; margin: 0 0 4px; } p { color: #647694; margin: 0 0 24px; }
+  .grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; max-width: 1100px; }
+  .caixa { border-radius: 16px; padding: 36px 28px; display: grid; place-items: center; min-height: 170px; border: 1px solid #DCE5F2; }
+  .claro { background: #fff; } .escuro { background: #0D1B35; border-color: #0D1B35; }
+  .caixa img { max-width: 100%; height: 72px; }
+  .legenda { font-size: 13px; color: #647694; margin-top: 8px; }
+  .icones { display: flex; gap: 22px; align-items: flex-end; }
+  .cores { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 8px; }
+  .cor { width: 120px; } .cor div { height: 52px; border-radius: 10px; border: 1px solid #DCE5F2; } .cor small { display: block; margin-top: 6px; font-size: 12px; color: #647694; }
+</style>
+</head>
+<body>
+  <h1>Identidade visual SISCON</h1>
+  <p>Arquivos em <code>public/img</code>: siscon-logo.svg, siscon-logo-branca.svg e siscon-icone.svg.</p>
+  <div class="grade">
+    <div><div class="caixa claro"><img src="siscon-logo.svg" alt="Logo SISCON para fundo claro"></div><div class="legenda">Versão principal · fundo claro</div></div>
+    <div><div class="caixa escuro"><img src="siscon-logo-branca.svg" alt="Logo SISCON para fundo escuro"></div><div class="legenda">Versão negativa · fundo escuro</div></div>
+    <div><div class="caixa claro"><div class="icones"><img src="siscon-icone.svg" style="height:96px" alt="Símbolo SISCON"><img src="siscon-icone.svg" style="height:48px" alt=""><img src="siscon-icone.svg" style="height:24px" alt=""></div></div><div class="legenda">Símbolo · ícone do app e favicon (legível até 24 px)</div></div>
+  </div>
+  <h1 style="margin-top:32px">Cores</h1>
+  <div class="cores">
+    <div class="cor"><div style="background:#2166CC"></div><small>Azul principal #2166CC</small></div>
+    <div class="cor"><div style="background:#367DE5"></div><small>Azul secundário #367DE5</small></div>
+    <div class="cor"><div style="background:#0D1B35"></div><small>Azul escuro #0D1B35</small></div>
+    <div class="cor"><div style="background:#EAF2FF"></div><small>Azul claro #EAF2FF</small></div>
+    <div class="cor"><div style="background:#647694"></div><small>Texto secundário #647694</small></div>
+  </div>
+</body>
+</html>
