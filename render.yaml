@@ -1,0 +1,19 @@
+# Demonstração online no Render (plano gratuito): https://render.com
+# Gera o condomínio fictício a cada partida; nada é guardado entre reinícios.
+services:
+  - type: web
+    name: siscon-demo
+    runtime: node
+    plan: free
+    buildCommand: node --version
+    startCommand: node demo/gerar-demo.js && node server.js
+    healthCheckPath: /versao
+    envVars:
+      - key: SISCON_DEMO_ONLINE
+        value: "1"
+      - key: SISCON_DADOS
+        value: demo/dados
+      - key: SISCON_HOJE
+        value: "2026-11-20"
+      - key: NODE_VERSION
+        value: "22"
