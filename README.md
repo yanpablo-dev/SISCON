@@ -1,8 +1,11 @@
 # SISCON — Gestão de Condomínios
 
 [![Testes](https://github.com/yanpablo-dev/SISCON/actions/workflows/testes.yml/badge.svg)](https://github.com/yanpablo-dev/SISCON/actions/workflows/testes.yml)
+[![Demo online](https://img.shields.io/badge/demo-online-46E3B7?logo=render&logoColor=white)](https://siscon-demo.onrender.com)
 
 Plataforma web para administradoras de condomínios: **financeiro, boletos, inadimplência, orçamento, fornecedores, manutenção, ocorrências e reservas** num só lugar. Roda num computador do escritório e os funcionários acessam pelo navegador, na rede interna.
+
+> 🚀 **Demonstração online:** **https://siscon-demo.onrender.com** — entre com `admin@siscon.local` / `demo1234` (ou pelo botão na tela de login). Os dados são fictícios e voltam ao estado inicial a cada reinício. No plano gratuito do Render, o primeiro acesso depois de um tempo parado pode levar até 1 minuto.
 
 > **Dados de demonstração.** O condomínio, as pessoas, os CPFs e os valores das imagens abaixo são **fictícios**, gerados pelo script `demo/gerar-demo.js`. O banco real nunca é versionado.
 
