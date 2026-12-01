@@ -10,7 +10,7 @@ const path = require('path');
 const crypto = require('crypto');
 const os = require('os');
 const Integracoes = require('./lib/integracoes');
-const { PORT, HOST, DB_FILE, PUBLIC_DIR } = require('./lib/servidor/config');
+const { PORT, HOST, DB_FILE, PUBLIC_DIR, DEMO_ONLINE } = require('./lib/servidor/config');
 const { carregar, backupDiario } = require('./lib/servidor/banco');
 const { Erro, enviarJSON, lerCorpo, servirArquivo } = require('./lib/servidor/http-util');
 const { api } = require('./lib/servidor/api');
@@ -40,7 +40,7 @@ const servidor = http.createServer(async (req, res) => {
       if (req.method !== 'GET' && req.headers['content-type'] && !req.headers['content-type'].includes('application/json')) throw new Erro(415, 'Use JSON.');
       return await api(req, res, url);
     }
-    if (url.pathname === '/versao') return enviarJSON(res, 200, { versao: versaoInterface() });
+    if (url.pathname === '/versao') return enviarJSON(res, 200, { versao: versaoInterface(), demo: DEMO_ONLINE });
     if (url.pathname === '/shared/calc.js') return servirArquivo(res, path.join(__dirname, 'lib', 'calc.js'));
     let arq = path.normalize(path.join(PUBLIC_DIR, decodeURIComponent(url.pathname)));
     if (!arq.startsWith(PUBLIC_DIR)) { res.writeHead(403); return res.end(); }

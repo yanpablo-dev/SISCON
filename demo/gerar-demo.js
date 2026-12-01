@@ -138,7 +138,7 @@ function cobrancaSaldo(cob, data) { return Calc.situacao(cob, { multa: 2, jurosM
 (async () => {
   if (fs.existsSync(path.join(PASTA, 'siscon-db.json'))) { console.error(`Já existe um banco em ${PASTA}. Apague a pasta para gerar de novo.`); process.exit(1); }
   fs.mkdirSync(PASTA, { recursive: true });
-  const srv = spawn(process.execPath, ['server.js'], { cwd: RAIZ, env: Object.assign({}, process.env, { PORT: String(PORTA), HOST: '127.0.0.1', SISCON_DADOS: PASTA, SISCON_HOJE: HOJE }), stdio: 'ignore' });
+  const srv = spawn(process.execPath, ['server.js'], { cwd: RAIZ, env: Object.assign({}, process.env, { PORT: String(PORTA), HOST: '127.0.0.1', SISCON_DADOS: PASTA, SISCON_HOJE: HOJE, SISCON_DEMO_ONLINE: '' }), stdio: 'ignore' });
   try {
     for (let i = 0; i < 50; i++) { try { await fetch(BASE + '/me'); break; } catch (e) { await new Promise(r => setTimeout(r, 100)); } }
     await api('POST', '/login', { email: 'admin@siscon.local', senha: 'admin123' });

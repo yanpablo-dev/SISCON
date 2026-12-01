@@ -708,6 +708,12 @@ function telaLogin(msg) {
     catch (er) { $('#l-erro').innerHTML = `<div class="aviso vermelho">${ic('alerta', 16)}<span>${esc(er.message)}</span></div>`; b.disabled = false; b.textContent = 'Entrar'; }
   };
   $('#l-email').focus();
+  // demonstração online: mostra a conta de teste com um botão para entrar
+  fetch('/versao').then(r => r.json()).then(v => {
+    if (!v.demo || !$('#flogin') || $('#l-demo')) return;
+    $('#l-erro').insertAdjacentHTML('beforebegin', `<div class="aviso azul" style="background:var(--azul-claro);color:var(--t-azul)">${ic('info', 16)}<span>Demonstração com dados fictícios: <b>admin@siscon.local</b> / <b>demo1234</b>. <a href="#" id="l-demo" style="font-weight:700">Entrar com a conta de demonstração</a></span></div>`);
+    $('#l-demo').onclick = ev => { ev.preventDefault(); $('#l-email').value = 'admin@siscon.local'; $('#l-senha').value = 'demo1234'; f.requestSubmit(); };
+  }).catch(() => {});
 }
 /* "Esqueceu a senha?": registra o pedido para o administrador (sem e-mail configurado, nada é enviado) */
 ACOES.esqueciSenha = () => {
